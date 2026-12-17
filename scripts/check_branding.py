@@ -5,6 +5,6 @@ app=Path("apps/live_data")
 s=json.loads((app/"app.json").read_text())
 assert s["id"]=="live_data" and s["title"]=="M_signals"
 assert s["screens"][0]["title"]==s["texts"]["zh-CN"]["title"]==s["startWidget"]["name"]=="M_signals"
-assert subprocess.check_output(["git","hash-object",str(app/"icon.png")],text=True).strip()=="aa3cbd30fdda73e35919e50c64b7ecd68d86606e"
+assert subprocess.check_output(["git","hash-object",str(app/"icon.png")],text=True).strip()=="a10aa137c802ec8b88b46cc5b8e4d51dfa9c019f"
 b=(app/"icon.png").read_bytes()
-assert b.startswith(bytes.fromhex("89504e470d0a1a0a")) and struct.unpack(">II",b[16:24])==(140,140)
+assert b.startswith(bytes.fromhex("89504e470d0a1a0a")) and struct.unpack(">II",b[16:24])==(352,352)
