@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [c0b1b37f](https://github.com/nunovelasco-creator/M_signals/commit/c0b1b37fe4f185208a94ec90ecb7236e4a23b3ef) — 2026-12-17
+- **Latest change on main:** [2e723c89](https://github.com/nunovelasco-creator/M_signals/commit/2e723c89e02d68f5b24842467846b406514af7b9) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_signals/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -23,7 +23,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 | Component | Version | Source |
 |---|---|---|
-| M&#95;signals | 1.2.21 | [Manifest](https://github.com/nunovelasco-creator/M_signals/blob/main/apps/live_data/app.json) |
+| M&#95;signals | 1.2.22 | [Manifest](https://github.com/nunovelasco-creator/M_signals/blob/main/apps/live_data/app.json) |
 
 ### Recent releases
 
@@ -33,14 +33,14 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [2e723c89](https://github.com/nunovelasco-creator/M_signals/commit/2e723c89e02d68f5b24842467846b406514af7b9) · 2026-12-17 — Apply approved premium launcher icon &#40;1.2.22&#41;
+- [7eae3cc4](https://github.com/nunovelasco-creator/M_signals/commit/7eae3cc45e1395eae682ba5d1e3d8973bcc67ef6) · 2026-12-17 — docs: mirror original application documentation
 - [c0b1b37f](https://github.com/nunovelasco-creator/M_signals/commit/c0b1b37fe4f185208a94ec90ecb7236e4a23b3ef) · 2026-12-17 — docs: keep generated English strings safe in Python templates
 - [ee79da6c](https://github.com/nunovelasco-creator/M_signals/commit/ee79da6cdc70a7b9ff05a1347c01f27213aca8fd) · 2026-12-17 — docs: use English-only README content and templates
 - [98a45a8a](https://github.com/nunovelasco-creator/M_signals/commit/98a45a8a9f8589c0ef33a01b3114ff4021cd5e35) · 2026-12-17 — docs: use English-only README content and templates
 - [6c6fc121](https://github.com/nunovelasco-creator/M_signals/commit/6c6fc121e57db828ac588cf613c71005cf589846) · 2026-12-17 — docs: use English-only README content and templates
 - [197f3f8f](https://github.com/nunovelasco-creator/M_signals/commit/197f3f8f3674b440e7ea28c93e37b48639ece613) · 2026-12-17 — docs: mirror original application documentation
 - [488170c3](https://github.com/nunovelasco-creator/M_signals/commit/488170c33fcb5b1a86ee400f6124853a8a5ea0e4) · 2026-12-17 — Import pinned Live Data 1.2.20 as M&#95;signals 1.2.21 with protected branding and upstream CI
-- [57acdd60](https://github.com/nunovelasco-creator/M_signals/commit/57acdd6009bea087eba90b7f3f037ee1d1ecfe94) · 2026-12-17 — Update README.md
-- [86eb7582](https://github.com/nunovelasco-creator/M_signals/commit/86eb7582938f8b26d92b5f8218430f33ef726de5) · 2026-12-17 — Initial commit
 
 <!-- M-DOCS:END -->
 
