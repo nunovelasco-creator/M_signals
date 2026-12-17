@@ -1,26 +1,36 @@
 # M_signals
 
+<!-- M-DISTRIBUTION:BEGIN -->
+## M_STORE distribution
+
+**Status checked on 2026-12-17:** Not installable through M_STORE yet: synchronization status records a shared `idrive7-renderd` runtime review block. Do not bypass this block.
+
+[Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
+
+The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+<!-- M-DISTRIBUTION:END -->
+
 <!-- M-DOCS:BEGIN -->
-## Estado atual / Current status
+## Current status
 
-> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Última alteração na main:** [197f3f8f](https://github.com/nunovelasco-creator/M_signals/commit/197f3f8f3674b440e7ea28c93e37b48639ece613) — 2026-12-17
-- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_signals/actions)
-- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+- **Latest change on main:** [197f3f8f](https://github.com/nunovelasco-creator/M_signals/commit/197f3f8f3674b440e7ea28c93e37b48639ece613) — 2026-12-17
+- **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_signals/actions)
+- **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-### Versões no código / Source versions
+### Source versions
 
-| Componente | Versão | Fonte |
+| Component | Version | Source |
 |---|---|---|
-| M&#95;signals | 1.2.21 | [Manifesto](https://github.com/nunovelasco-creator/M_signals/blob/main/apps/live_data/app.json) |
+| M&#95;signals | 1.2.21 | [Manifest](https://github.com/nunovelasco-creator/M_signals/blob/main/apps/live_data/app.json) |
 
-### Publicações recentes / Recent releases
+### Recent releases
 
-Ainda não há releases versionadas publicadas neste repositório.
-- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+No versioned releases have been published in this repository yet.
+- [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
-### Histórico recente / Recent changes
+### Recent changes
 
 - [197f3f8f](https://github.com/nunovelasco-creator/M_signals/commit/197f3f8f3674b440e7ea28c93e37b48639ece613) · 2026-12-17 — docs: mirror original application documentation
 - [488170c3](https://github.com/nunovelasco-creator/M_signals/commit/488170c33fcb5b1a86ee400f6124853a8a5ea0e4) · 2026-12-17 — Import pinned Live Data 1.2.20 as M&#95;signals 1.2.21 with protected branding and upstream CI
@@ -30,17 +40,17 @@ Ainda não há releases versionadas publicadas neste repositório.
 <!-- M-DOCS:END -->
 
 <!-- M-UPSTREAM-DOCS:BEGIN -->
-## M_signals — adaptação do projeto original
+## M_signals — adaptation of the original project
 
-**Origem:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [base aceite 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+**Upstream:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [accepted baseline 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-**Alterações específicas da nossa aplicação:** Nome e ícone próprios. Margem transparente para o foco nativo; layout, lógica e funções originais preservados.
+**M-specific changes:** Custom name and icon. Transparent margin for native focus; original layout, logic and functions preserved.
 
-**Instalação da versão M:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status). Não instalar simultaneamente a versão original com o mesmo ID.
+**Installing the M edition:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status). Do not install the original edition with the same ID at the same time.
 
-### Descrição e imagens do autor original
+### Original author's description and screenshots
 
-> As imagens e instruções originais documentam o upstream; não são garantia de que o layout M ou a validação física sejam idênticos.
+> Original screenshots and instructions describe the upstream project; they do not establish identical M layouts or physical validation.
 
 - **Live Data** — Live values from the car and its control units, and nothing but reading. **Gauges:** screens of your own made of dials, sport-display bars and big numbers (with the last 5 minutes as a trace); tap a gauge to choose its value from the car signals, the trip computer or the engine unit; one screen can be the home-screen widget. **Trips:** a trip computer that counts every drive in the background: distance, fuel, consumption and cost per trip, the last 5 trips, today, 7 / 30 days. **Signals:** what the car sends the head unit on its own (SOME/IP, nothing asked). **Engine:** the engine unit's values worth a look in groups (oil pressure and level, rail pressures, boost, ignition and knock per cylinder, VANOS, injector corrections, spark plug and particulate filter wear ...), decoding built in for the B58 / B48 / B38 (DME8FF_R), and every cylinder's misfires on one gauge. Units of your choice: °C / °F, bar / psi / kPa, Nm / lb-ft, kW / hp / PS, km / miles, litres / gallons (mpg), lambda or AFR. **Units:** every control unit's identification and, with a catalog made from the public SGBD reference (`kit/tools/sgbd_catalog.py`, not in git), every identifier its type lists. Its diagnostic link refuses everything but UDS `22` and OBD-II `01` / `09` before it reaches the car. Details: [apps/live_data/README.md](apps/live_data/README.md).
 
@@ -54,19 +64,19 @@ Ainda não há releases versionadas publicadas neste repositório.
 
 ![Original live_data screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/24afb6465027f4b4cb342251ae7ae306c8643086/docs/screens/live_data_trips.png)
 
-[Documentação e instruções originais completas](docs/upstream/README.md) · [Licença original](docs/upstream/LICENSE.original)
-[Manual do projeto original e galeria completa](docs/upstream/PROJECT-README.md)
+[Full original documentation and instructions](docs/upstream/README.md) · [Original license](docs/upstream/LICENSE.original)
+[Original project manual and full gallery](docs/upstream/PROJECT-README.md)
 
 <!-- M-UPSTREAM-DOCS:END -->
 
 ![M_signals](apps/live_data/icon.png)
 
-Adaptação M_STORE da aplicação Live Data para BMW MGU iDrive 7. Leitura de sinais e diagnóstico exclusivamente de leitura, instrumentos personalizáveis, computador de bordo e widget original.
+M_STORE adaptation of Live Data for BMW MGU iDrive 7. Read-only signals and diagnostics, customizable gauges, trip computer and the original widget.
 
-**Alterações locais:** nome M_signals, ícone próprio com margem transparente para o foco nativo, nome do widget e incremento de versão. Código e dados originais preservados. ID técnico `live_data` mantido; não instalar em simultâneo com a aplicação original.
+**Local changes:** M_signals name, custom icon with transparent margin for native focus, widget name and version increment. Original code and data preserved. Technical ID `live_data` retained; do not install alongside the original.
 
-**Origem:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [commit 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086) · [documentação original](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/apps/live_data/README.md).
+**Upstream:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [commit 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086) · [original documentation](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/apps/live_data/README.md).
 
-**Instalação:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE). A disponibilização depende dos testes e validação do pacote; validação física no MGU ainda pendente.
+**Installation:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE). Distribution depends on package testing and validation; physical MGU validation is pending.
 
-Licença MIT original preservada. Créditos ao autor e contribuidores do projeto upstream.
+Original MIT license retained. Credits to the upstream author and contributors.
