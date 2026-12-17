@@ -1,5 +1,34 @@
 # M_signals
 
+<!-- M-DOCS:BEGIN -->
+## Estado atual / Current status
+
+> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+
+- **Última alteração na main:** [197f3f8f](https://github.com/nunovelasco-creator/M_signals/commit/197f3f8f3674b440e7ea28c93e37b48639ece613) — 2026-12-17
+- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_signals/actions)
+- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+
+### Versões no código / Source versions
+
+| Componente | Versão | Fonte |
+|---|---|---|
+| M&#95;signals | 1.2.21 | [Manifesto](https://github.com/nunovelasco-creator/M_signals/blob/main/apps/live_data/app.json) |
+
+### Publicações recentes / Recent releases
+
+Ainda não há releases versionadas publicadas neste repositório.
+- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+
+### Histórico recente / Recent changes
+
+- [197f3f8f](https://github.com/nunovelasco-creator/M_signals/commit/197f3f8f3674b440e7ea28c93e37b48639ece613) · 2026-12-17 — docs: mirror original application documentation
+- [488170c3](https://github.com/nunovelasco-creator/M_signals/commit/488170c33fcb5b1a86ee400f6124853a8a5ea0e4) · 2026-12-17 — Import pinned Live Data 1.2.20 as M&#95;signals 1.2.21 with protected branding and upstream CI
+- [57acdd60](https://github.com/nunovelasco-creator/M_signals/commit/57acdd6009bea087eba90b7f3f037ee1d1ecfe94) · 2026-12-17 — Update README.md
+- [86eb7582](https://github.com/nunovelasco-creator/M_signals/commit/86eb7582938f8b26d92b5f8218430f33ef726de5) · 2026-12-17 — Initial commit
+
+<!-- M-DOCS:END -->
+
 <!-- M-UPSTREAM-DOCS:BEGIN -->
 ## M_signals — adaptação do projeto original
 
