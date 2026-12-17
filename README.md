@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [ee79da6c](https://github.com/nunovelasco-creator/M_signals/commit/ee79da6cdc70a7b9ff05a1347c01f27213aca8fd) — 2026-12-17
+- **Latest change on main:** [c0b1b37f](https://github.com/nunovelasco-creator/M_signals/commit/c0b1b37fe4f185208a94ec90ecb7236e4a23b3ef) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_signals/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -33,6 +33,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [c0b1b37f](https://github.com/nunovelasco-creator/M_signals/commit/c0b1b37fe4f185208a94ec90ecb7236e4a23b3ef) · 2026-12-17 — docs: keep generated English strings safe in Python templates
 - [ee79da6c](https://github.com/nunovelasco-creator/M_signals/commit/ee79da6cdc70a7b9ff05a1347c01f27213aca8fd) · 2026-12-17 — docs: use English-only README content and templates
 - [98a45a8a](https://github.com/nunovelasco-creator/M_signals/commit/98a45a8a9f8589c0ef33a01b3114ff4021cd5e35) · 2026-12-17 — docs: use English-only README content and templates
 - [6c6fc121](https://github.com/nunovelasco-creator/M_signals/commit/6c6fc121e57db828ac588cf613c71005cf589846) · 2026-12-17 — docs: use English-only README content and templates
