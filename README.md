@@ -1,2 +1,2 @@
 # M_signals
-arâmetros do motor, diagnóstico de leitura e computador de bordo.
+Live vehicle signals and diagnostics for BMW MGU iDrive 7 — M_STORE Edition
