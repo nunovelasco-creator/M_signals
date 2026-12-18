@@ -1,13 +1,24 @@
 # M_signals
 
+<!-- M-PROJECT-UPDATE:BEGIN -->
+<img src="apps/live_data/icon.png" alt="M_signals launcher icon" width="144" />
+
+## Latest project update — 2026-12-18
+
+Live Data retains the original signal display and M_signals branding. Source 1.2.23 was qualified; central 1.2.24 uses native-size artwork. New shared-runtime updates still require review; the existing catalog entry is available.
+
+[Approved HD icon master](https://github.com/nunovelasco-creator/M_STORE/blob/main/branding/hd-352/M_signals.png) · [Source history](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases)
+<!-- M-PROJECT-UPDATE:END -->
+
+
 <!-- M-DISTRIBUTION:BEGIN -->
 ## M_STORE distribution
 
-**Status checked on 2026-12-17:** Not installable through M_STORE yet: synchronization status records a shared `idrive7-renderd` runtime review block. Do not bypass this block.
+**Status checked on 2026-12-18:** **M_signals 1.2.24** is present in the central catalog (installation ID `live_data`). Available — physical validation pending. The central package version may differ from the source release; catalog inclusion does not itself establish physical validation.
 
 [Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
 
-The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+The live catalog takes precedence over this dated snapshot.
 <!-- M-DISTRIBUTION:END -->
 
 <!-- M-DOCS:BEGIN -->
@@ -76,8 +87,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 [Latest original documentation — not necessarily integrated](docs/upstream/LATEST-ORIGINAL.md)
 
 <!-- M-UPSTREAM-DOCS:END -->
-
-![M_signals](apps/live_data/icon.png)
 
 M_STORE adaptation of Live Data for BMW MGU iDrive 7. Read-only signals and diagnostics, customizable gauges, trip computer and the original widget.
 
