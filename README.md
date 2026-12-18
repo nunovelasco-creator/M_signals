@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [d6ce8a96](https://github.com/nunovelasco-creator/M_signals/commit/d6ce8a96b8699d5ba063227231632d8b57b96c20) — 2026-12-17
+- **Latest change on main:** [2e9a1a9b](https://github.com/nunovelasco-creator/M_signals/commit/2e9a1a9b94e8583bb362f07a7aaa2a330865feb4) — 2026-12-18
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_signals/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_signals/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_signals/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -35,6 +35,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [2e9a1a9b](https://github.com/nunovelasco-creator/M_signals/commit/2e9a1a9b94e8583bb362f07a7aaa2a330865feb4) · 2026-12-18 — docs: mirror original application documentation
 - [d6ce8a96](https://github.com/nunovelasco-creator/M_signals/commit/d6ce8a96b8699d5ba063227231632d8b57b96c20) · 2026-12-17 — docs: mirror original application documentation
 - [b078abe6](https://github.com/nunovelasco-creator/M_signals/commit/b078abe61dff4459ccca7a72bc11a4b130954c01) · 2026-12-17 — Qualify approved HD icon as new immutable 1.2.23 package
 - [6e7581e5](https://github.com/nunovelasco-creator/M_signals/commit/6e7581e53f146fcaac433f7f738ed71237c6531c) · 2026-12-17 — Integrate approved M&#95;STORE HD 352px launcher icon
@@ -42,7 +43,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 - [2e723c89](https://github.com/nunovelasco-creator/M_signals/commit/2e723c89e02d68f5b24842467846b406514af7b9) · 2026-12-17 — Apply approved premium launcher icon &#40;1.2.22&#41;
 - [7eae3cc4](https://github.com/nunovelasco-creator/M_signals/commit/7eae3cc45e1395eae682ba5d1e3d8973bcc67ef6) · 2026-12-17 — docs: mirror original application documentation
 - [c0b1b37f](https://github.com/nunovelasco-creator/M_signals/commit/c0b1b37fe4f185208a94ec90ecb7236e4a23b3ef) · 2026-12-17 — docs: keep generated English strings safe in Python templates
-- [ee79da6c](https://github.com/nunovelasco-creator/M_signals/commit/ee79da6cdc70a7b9ff05a1347c01f27213aca8fd) · 2026-12-17 — docs: use English-only README content and templates
 
 <!-- M-DOCS:END -->
 
